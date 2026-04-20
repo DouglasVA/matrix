@@ -8,8 +8,10 @@ Display the main diagonal
 Count negative numbers
 
 ## 🛠️ Technologies Used
-Java
-Scanner (user input)
+- Java (JDK 17+)
+- IntelliJ IDEA
+- Git & GitHub
+- Scanner (for user input)
 
 ## 📚 Concepts Applied
 🔹 Matrices (2D Arrays)
